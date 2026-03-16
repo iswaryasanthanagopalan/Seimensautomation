@@ -1,0 +1,6 @@
+[WorkflowPage] Validated workflow input data for item 10, index 24
+[WorkflowPage] Starting Work Details form fill
+[WorkflowPage] Date set successfully from value "38412"
+[WorkflowPage] Completed Work Details form and moved to next step
+[WorkflowPage] Validated participant/notification data for user contains "ACES test user 04"
+[WorkflowPage] Starting Contact Persons and Notifications steps

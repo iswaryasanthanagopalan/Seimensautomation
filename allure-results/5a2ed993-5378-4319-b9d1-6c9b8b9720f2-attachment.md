@@ -1,0 +1,595 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - link "Go to main content" [ref=e5] [cursor=pointer]:
+      - /url: "#"
+    - link "Go to search bar" [ref=e8] [cursor=pointer]:
+      - /url: "#"
+    - link "Go to navigation" [ref=e11] [cursor=pointer]:
+      - /url: "#"
+  - generic [ref=e12]:
+    - banner "Top Panel" [ref=e13]:
+      - generic [ref=e14]:
+        - button "Toggle Left Navigation" [ref=e15] [cursor=pointer]: 
+        - generic [ref=e19]:
+          - button [ref=e30] [cursor=pointer]
+          - link "Generic Workflow Self-Service" [ref=e33] [cursor=pointer]:
+            - /url: "#"
+          - generic [ref=e35]: PRE-PRODUCTION
+          - generic [ref=e38]:
+            - button "Reload this page for accessing Menu items" [ref=e44] [cursor=pointer]
+            - generic [ref=e48]:
+              - textbox "Enter text to search" [ref=e53]:
+                - /placeholder: ""
+              - button "Click to search" [ref=e58] [cursor=pointer]: 
+          - link "Quick Start" [ref=e67] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e68]: 
+            - text: Quick Start
+          - link "Help" [ref=e71] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e72]: 
+            - text: Help
+          - button "Click here to Log off" [ref=e76] [cursor=pointer]
+          - button "Iswarya TAUser1 GWSS" [ref=e80] [cursor=pointer]:
+            - img:
+              - generic: IG
+    - complementary "Left Panel" [ref=e81]:
+      - navigation [ref=e88]:
+        - menubar [ref=e93]:
+          - menuitem " New" [expanded] [ref=e94] [cursor=pointer]:
+            - generic [ref=e95]: 
+            - generic [ref=e97]: New
+            - text: 
+        - menubar [ref=e100]:
+          - menuitem "Worklist" [ref=e101] [cursor=pointer]:
+            - generic [ref=e104]: Worklist
+          - menuitem "Cases" [ref=e105] [cursor=pointer]:
+            - generic [ref=e108]: Cases
+          - menuitem "Search cases" [ref=e109] [cursor=pointer]:
+            - generic [ref=e112]: Search cases
+          - menuitem "My Open Cases" [ref=e113] [cursor=pointer]:
+            - generic [ref=e116]: My Open Cases
+          - menuitem "My Resolved Cases" [ref=e117] [cursor=pointer]:
+            - generic [ref=e120]: My Resolved Cases
+          - menuitem "Configurations" [ref=e121] [cursor=pointer]:
+            - generic [ref=e124]: Configurations
+          - menuitem "Private configurations" [ref=e125] [cursor=pointer]:
+            - generic [ref=e128]: Private configurations
+          - menuitem "Report - My Participation" [ref=e129] [cursor=pointer]:
+            - generic [ref=e132]: Report - My Participation
+        - generic [ref=e139]:
+          - generic [ref=e141]:
+            - heading "Recents" [level=2] [ref=e142]
+            - link "See all" [ref=e146] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e149]:
+            - link "10 IDT-SR-166" [ref=e152] [cursor=pointer]:
+              - generic [ref=e154]:
+                - generic [ref=e155]: "10"
+                - text: 
+              - generic [ref=e158]: IDT-SR-166
+            - link "IDT-SR-165" [ref=e161] [cursor=pointer]:
+              - generic:
+                - generic: 
+              - generic [ref=e164]: IDT-SR-165
+            - link "IDT-SR-164" [ref=e167] [cursor=pointer]:
+              - generic:
+                - generic: 
+              - generic [ref=e170]: IDT-SR-164
+            - link "10 IDT-SR-163" [ref=e173] [cursor=pointer]:
+              - generic [ref=e175]:
+                - generic [ref=e176]: "10"
+                - text: 
+              - generic [ref=e179]: IDT-SR-163
+            - link "10 IDT-SR-162" [ref=e182] [cursor=pointer]:
+              - generic [ref=e184]:
+                - generic [ref=e185]: "10"
+                - text: 
+              - generic [ref=e188]: IDT-SR-162
+    - main "Center Panel" [ref=e189]:
+      - generic [ref=e191]:
+        - main [ref=e192]:
+          - generic [ref=e197]:
+            - generic:
+              - generic:
+                - table:
+                  - rowgroup:
+                    - row:
+                      - cell:
+                        - table:
+                          - rowgroup:
+                            - row:
+                              - cell
+                              - cell
+            - list [ref=e198]:
+              - listitem [ref=e199]:
+                - menu "Currently open" [ref=e200] [cursor=pointer]:
+                  - generic [ref=e202]: ▼
+            - tablist [ref=e204]:
+              - tab "Worklist" [ref=e205]:
+                - generic [ref=e207]: Worklist
+              - tab "IDT-SR-167 Press Delete to close the current tab" [selected] [ref=e208]:
+                - generic [ref=e210]:
+                  - img [ref=e211]
+                  - generic [ref=e212] [cursor=pointer]: IDT-SR-167
+                  - button "Close this tab" [ref=e213] [cursor=pointer]: 
+              - listitem [ref=e214]:
+                - generic:
+                  - table:
+                    - rowgroup:
+                      - row
+          - tabpanel "IDT-SR-167 Press Delete to close the current tab" [ref=e219]:
+            - iframe [active] [ref=e220]:
+              - generic "IDT Workflow Special Release IDT-SR-167" [ref=f2e1]:
+                - generic [ref=f2e3]:
+                  - text: 
+                  - generic [ref=f2e4]:
+                    - generic:
+                      - table:
+                        - rowgroup:
+                          - row:
+                            - cell
+                    - generic:
+                      - table:
+                        - rowgroup:
+                          - row:
+                            - cell
+                    - generic:
+                      - table:
+                        - rowgroup:
+                          - row:
+                            - cell
+                    - table [ref=f2e6]:
+                      - rowgroup [ref=f2e7]:
+                        - row "Special Release Approval Workflow (IDT-SR-167) Additional information Contact Persons Instructions for Initiator Dear Initiator, please check the Release Matrix to assign task to the Roles. You can find it under the attachments section at the bottom of the page. For the drop down lists with blue incidation at the corner, you can either type or use the down arrow key ( ↓ ) to see the values Other actions" [ref=f2e8]:
+                          - cell "Special Release Approval Workflow (IDT-SR-167) Additional information Contact Persons Instructions for Initiator Dear Initiator, please check the Release Matrix to assign task to the Roles. You can find it under the attachments section at the bottom of the page. For the drop down lists with blue incidation at the corner, you can either type or use the down arrow key ( ↓ ) to see the values Other actions" [ref=f2e9]:
+                            - generic [ref=f2e14]:
+                              - generic [ref=f2e19]:
+                                - generic [ref=f2e24]:
+                                  - generic [ref=f2e28]: Special Release Approval Workflow
+                                  - generic [ref=f2e32]: (IDT-SR-167)
+                                - generic [ref=f2e37] [cursor=pointer]:
+                                  - generic "Additional information" [ref=f2e38]
+                                  - heading "Additional information" [level=2] [ref=f2e41]:
+                                    - button "Additional information" [expanded] [ref=f2e42]
+                                - generic [ref=f2e49]:
+                                  - generic [ref=f2e51] [cursor=pointer]:
+                                    - generic "Contact Persons" [ref=f2e52]
+                                    - heading "Contact Persons" [level=2] [ref=f2e55]:
+                                      - button "Contact Persons" [ref=f2e56]
+                                  - text:  
+                                - generic [ref=f2e59]:
+                                  - generic [ref=f2e61] [cursor=pointer]:
+                                    - generic "Instructions for Initiator" [ref=f2e62]
+                                    - heading "Instructions for Initiator" [level=2] [ref=f2e65]:
+                                      - button "Instructions for Initiator" [expanded] [ref=f2e66]
+                                  - generic [ref=f2e73]:
+                                    - paragraph [ref=f2e74]:
+                                      - strong [ref=f2e76]: Dear Initiator,
+                                    - paragraph [ref=f2e77]:
+                                      - strong [ref=f2e79]: please check the Release Matrix to assign task to the Roles. You can find it under the attachments section at the bottom of the page.
+                                    - paragraph [ref=f2e80]:
+                                      - generic [ref=f2e81]:
+                                        - strong [ref=f2e82]: For the drop down lists with blue incidation at the corner, you can either type or use the down arrow key (
+                                        - text: ↓
+                                        - strong [ref=f2e83]: ) to see the values
+                                    - paragraph [ref=f2e84]
+                              - button "Other actions" [ref=f2e94] [cursor=pointer]:
+                                - text: Other actions
+                                - img [ref=f2e95]
+                    - list [ref=f2e98]:
+                      - listitem [ref=f2e99]:
+                        - link "current step Work Details" [ref=f2e100] [cursor=pointer]:
+                          - /url: "#"
+                          - generic [ref=f2e101]: Work Details
+                      - listitem [ref=f2e102]:
+                        - link "future step Stages & Roles" [ref=f2e103] [cursor=pointer]:
+                          - /url: "#"
+                          - text: Stages & Roles
+                      - listitem [ref=f2e104]:
+                        - link "future step Notifications" [ref=f2e105] [cursor=pointer]:
+                          - /url: "#"
+                          - text: Notifications
+                      - listitem [ref=f2e106]:
+                        - link "future step Summary" [ref=f2e107] [cursor=pointer]:
+                          - /url: "#"
+                          - text: Summary
+                    - table [ref=f2e108]:
+                      - rowgroup [ref=f2e109]:
+                        - row [ref=f2e110]:
+                          - cell [ref=f2e111]:
+                            - generic [ref=f2e113]:
+                              - generic [ref=f2e125]: Work Details
+                              - generic [ref=f2e128]:
+                                - generic [ref=f2e131]:
+                                  - generic [ref=f2e138]:
+                                    - generic [ref=f2e139]:
+                                      - generic [ref=f2e141] [cursor=pointer]:
+                                        - generic "Case details" [ref=f2e142]
+                                        - heading "Case details" [level=4] [ref=f2e145]:
+                                          - button "Case details" [expanded] [ref=f2e146]
+                                      - generic [ref=f2e150]:
+                                        - generic [ref=f2e151]:
+                                          - text: Applicant
+                                          - generic [ref=f2e152]: Iswarya TAUser1 GWSS
+                                        - generic [ref=f2e153]:
+                                          - text: Application date
+                                          - generic [ref=f2e154]: 03/13/2026
+                                        - generic [ref=f2e155]:
+                                          - text: Sequential special release number
+                                          - generic [ref=f2e156]: IDT-SR-167
+                                    - generic [ref=f2e163]:
+                                      - generic [ref=f2e165] [cursor=pointer]:
+                                        - generic "General Information" [ref=f2e166]
+                                        - heading "General Information" [level=4] [ref=f2e169]:
+                                          - button "General Information" [expanded] [ref=f2e170]
+                                      - generic [ref=f2e172]:
+                                        - generic [ref=f2e174]:
+                                          - generic [ref=f2e175]:
+                                            - generic [ref=f2e176]:
+                                              - text: Item No.
+                                              - img [ref=f2e177]
+                                            - combobox "Item No." [ref=f2e179]: "15"
+                                          - generic [ref=f2e181]:
+                                            - generic [ref=f2e182]:
+                                              - text: Index
+                                              - img [ref=f2e183]
+                                            - textbox "Index" [ref=f2e186]:
+                                              - /placeholder: ""
+                                              - text: "20"
+                                          - generic [ref=f2e187]:
+                                            - generic [ref=f2e188]:
+                                              - text: Article title
+                                              - img [ref=f2e189]
+                                            - combobox "Article title" [ref=f2e191]: Test
+                                          - generic [ref=f2e193]:
+                                            - generic [ref=f2e194]:
+                                              - text: Specification / Target state
+                                              - img [ref=f2e195]
+                                            - textbox "Specification / Target state" [ref=f2e198]:
+                                              - /placeholder: ""
+                                              - text: AV
+                                          - generic [ref=f2e199]:
+                                            - generic [ref=f2e200]:
+                                              - text: Description of the deviation
+                                              - img [ref=f2e201]
+                                            - textbox "Description of the deviation" [ref=f2e204]:
+                                              - /placeholder: ""
+                                              - text: vv
+                                          - generic [ref=f2e205]:
+                                            - generic [ref=f2e206]:
+                                              - text: Number of parts checked
+                                              - img [ref=f2e207]
+                                            - textbox "Number of parts checked" [ref=f2e210]:
+                                              - /placeholder: ""
+                                              - text: "10"
+                                          - generic [ref=f2e211]:
+                                            - generic [ref=f2e212]:
+                                              - text: Failure rate
+                                              - img [ref=f2e213]
+                                            - textbox "Failure rate" [ref=f2e216]:
+                                              - /placeholder: ""
+                                              - text: "1"
+                                        - generic [ref=f2e218]:
+                                          - generic [ref=f2e219]:
+                                            - generic [ref=f2e220]:
+                                              - text: Is the cause known?
+                                              - img [ref=f2e221]
+                                            - combobox "Is the cause known?" [ref=f2e223]:
+                                              - option "Please Select..."
+                                              - option "Yes" [selected]
+                                              - option "No"
+                                          - generic [ref=f2e224]:
+                                            - generic [ref=f2e225]:
+                                              - text: Root Cause Known Comments
+                                              - img [ref=f2e226]
+                                            - textbox "Root Cause Known Comments" [active] [ref=f2e230]:
+                                              - /placeholder: ""
+                                              - text: Test
+                                          - text: 
+                                        - generic [ref=f2e232]:
+                                          - generic [ref=f2e233]:
+                                            - generic [ref=f2e234]:
+                                              - text: Corrective action defined?
+                                              - img [ref=f2e235]
+                                            - combobox "Corrective action defined?" [ref=f2e237]:
+                                              - option "Please Select..."
+                                              - option "Yes" [selected]
+                                              - option "No"
+                                          - text: 
+                                        - generic [ref=f2e238]:
+                                          - generic [ref=f2e239]: Scope of approval
+                                          - generic [ref=f2e242]:
+                                            - generic [ref=f2e243]:
+                                              - generic [ref=f2e244]: Quantity
+                                              - textbox "Quantity" [ref=f2e247]:
+                                                - /placeholder: ""
+                                            - generic [ref=f2e248]:
+                                              - generic [ref=f2e249]: Date
+                                              - group [ref=f2e251]:
+                                                - textbox "Date" [ref=f2e252]
+                                                - button "Date date picker" [ref=f2e253] [cursor=pointer]
+                                            - generic [ref=f2e254]:
+                                              - generic [ref=f2e255]: Change number
+                                              - textbox "Change number" [ref=f2e258]:
+                                                - /placeholder: ""
+                                            - generic [ref=f2e259]:
+                                              - generic [ref=f2e260]: Order Number
+                                              - textbox "Order Number" [ref=f2e263]:
+                                                - /placeholder: ""
+                                        - generic [ref=f2e264]:
+                                          - generic [ref=f2e265]: Other Details
+                                          - generic [ref=f2e268]:
+                                            - generic [ref=f2e271]:
+                                              - table [ref=f2e274]:
+                                                - rowgroup [ref=f2e275]:
+                                                  - row "Superordinate Art. Numbers Click to sort" [ref=f2e276]:
+                                                    - columnheader "Superordinate Art. Numbers" [ref=f2e277] [cursor=pointer]:
+                                                      - generic [ref=f2e279]:
+                                                        - generic [ref=f2e280]: Superordinate Art. Numbers
+                                                        - generic "Click to sort"
+                                                    - columnheader "Click to sort" [ref=f2e281] [cursor=pointer]:
+                                                      - generic [ref=f2e283]:
+                                                        - generic "Click to sort"
+                                                  - row "No items" [ref=f2e285]:
+                                                    - cell "No items" [ref=f2e286]:
+                                                      - generic [ref=f2e293]: No items
+                                              - link "Add item" [ref=f2e296] [cursor=pointer]:
+                                                - /url: "#"
+                                                - generic [ref=f2e297]: 
+                                                - text: Add item
+                                            - generic [ref=f2e298]:
+                                              - generic [ref=f2e299]: 3D – Corrective measures
+                                              - textbox "3D – Corrective measures" [ref=f2e303]:
+                                                - /placeholder: ""
+                                            - generic [ref=f2e304]:
+                                              - generic [ref=f2e305]: Affected customer and / or production orders
+                                              - textbox "Affected customer and / or production orders" [ref=f2e308]:
+                                                - /placeholder: ""
+                                            - generic [ref=f2e309]:
+                                              - generic [ref=f2e310]: Causing process
+                                              - combobox "Causing process" [ref=f2e312]:
+                                                - option "Please Select..." [selected]
+                                                - option "Design"
+                                                - option "Organization"
+                                                - option "Production"
+                                                - option "Supplier"
+                                                - option "Other"
+                                            - generic [ref=f2e313]:
+                                              - generic [ref=f2e314]: Causing Process Comments
+                                              - textbox "Causing Process Comments" [ref=f2e318]:
+                                                - /placeholder: ""
+                                    - generic [ref=f2e325]:
+                                      - generic [ref=f2e327] [cursor=pointer]:
+                                        - generic "Risk Assessment Stage 1" [ref=f2e328]
+                                        - heading "Risk Assessment Stage 1" [level=4] [ref=f2e331]:
+                                          - button "Risk Assessment Stage 1" [expanded] [ref=f2e332]
+                                      - generic [ref=f2e337]:
+                                        - table [ref=f2e340]:
+                                          - rowgroup [ref=f2e341]:
+                                            - row "Role Impact on product or plant Prediction of the occurrence of the cause of the error Discovery ability Optional description of the risk assessed Release recommendation Remarks Click to sort" [ref=f2e342]:
+                                              - columnheader "Role" [ref=f2e343] [cursor=pointer]:
+                                                - generic [ref=f2e345]:
+                                                  - generic [ref=f2e346]: Role
+                                                  - generic "Click to sort"
+                                              - columnheader "Impact on product or plant" [ref=f2e347] [cursor=pointer]:
+                                                - generic [ref=f2e349]:
+                                                  - generic [ref=f2e350]: Impact on product or plant
+                                                  - generic "Click to sort"
+                                              - columnheader "Prediction of the occurrence of the cause of the error" [ref=f2e351] [cursor=pointer]:
+                                                - generic [ref=f2e353]:
+                                                  - generic [ref=f2e354]: Prediction of the occurrence of the cause of the error
+                                                  - generic "Click to sort"
+                                              - columnheader "Discovery ability" [ref=f2e355] [cursor=pointer]:
+                                                - generic [ref=f2e357]:
+                                                  - generic [ref=f2e358]: Discovery ability
+                                                  - generic "Click to sort"
+                                              - columnheader "Optional description of the risk assessed" [ref=f2e359] [cursor=pointer]:
+                                                - generic [ref=f2e361]:
+                                                  - generic [ref=f2e362]: Optional description of the risk assessed
+                                                  - generic "Click to sort"
+                                              - columnheader "Release recommendation" [ref=f2e363] [cursor=pointer]:
+                                                - generic [ref=f2e365]:
+                                                  - generic [ref=f2e366]: Release recommendation
+                                                  - generic "Click to sort"
+                                              - columnheader "Remarks" [ref=f2e367] [cursor=pointer]:
+                                                - generic [ref=f2e369]:
+                                                  - generic [ref=f2e370]: Remarks
+                                                  - generic "Click to sort"
+                                              - columnheader "Click to sort" [ref=f2e371] [cursor=pointer]:
+                                                - generic [ref=f2e373]:
+                                                  - generic "Click to sort"
+                                            - row "R&D Please Select... Please Select... Please Select... Please Select... Delete" [ref=f2e375]:
+                                              - cell "R&D" [ref=f2e376] [cursor=pointer]:
+                                                - generic [ref=f2e378]:
+                                                  - combobox "Please Select..." [disabled]: R&D
+                                              - cell "Please Select..." [ref=f2e380] [cursor=pointer]:
+                                                - generic [ref=f2e381]:
+                                                  - combobox [disabled]:
+                                                    - option "Please Select..." [selected]
+                                                    - option "Very High"
+                                                    - option "High"
+                                                    - option "Medium"
+                                                    - option "Low"
+                                                    - option "Very Low"
+                                              - cell "Please Select..." [ref=f2e382] [cursor=pointer]:
+                                                - generic [ref=f2e383]:
+                                                  - combobox [disabled]:
+                                                    - option "Please Select..." [selected]
+                                                    - option "Extremely High"
+                                                    - option "Very High"
+                                                    - option "High"
+                                                    - option "Medium"
+                                                    - option "Low"
+                                                    - option "Very Low"
+                                                    - option "Extremely Low"
+                                              - cell "Please Select..." [ref=f2e384] [cursor=pointer]:
+                                                - generic [ref=f2e385]:
+                                                  - combobox [disabled]:
+                                                    - option "Please Select..." [selected]
+                                                    - option "Very High"
+                                                    - option "High"
+                                                    - option "Medium"
+                                                    - option "Low"
+                                                    - option "Very Low"
+                                              - cell [ref=f2e386] [cursor=pointer]:
+                                                - generic [ref=f2e388]:
+                                                  - textbox [disabled]
+                                              - cell "Please Select..." [ref=f2e389] [cursor=pointer]:
+                                                - generic [ref=f2e390]:
+                                                  - combobox [disabled]:
+                                                    - option "Please Select..." [selected]
+                                                    - option "Yes"
+                                                    - option "No"
+                                              - cell [ref=f2e391] [cursor=pointer]:
+                                                - generic [ref=f2e393]:
+                                                  - textbox [disabled]
+                                              - cell "Delete" [ref=f2e394] [cursor=pointer]:
+                                                - generic [ref=f2e397]:
+                                                  - link "Delete":
+                                                    - /url: "#"
+                                            - row "Quality Please Select... Please Select... Please Select... Please Select... Delete" [ref=f2e398]:
+                                              - cell "Quality" [ref=f2e399] [cursor=pointer]:
+                                                - generic [ref=f2e401]:
+                                                  - combobox "Please Select..." [disabled]: Quality
+                                              - cell "Please Select..." [ref=f2e403] [cursor=pointer]:
+                                                - generic [ref=f2e404]:
+                                                  - combobox [disabled]:
+                                                    - option "Please Select..." [selected]
+                                                    - option "Very High"
+                                                    - option "High"
+                                                    - option "Medium"
+                                                    - option "Low"
+                                                    - option "Very Low"
+                                              - cell "Please Select..." [ref=f2e405] [cursor=pointer]:
+                                                - generic [ref=f2e406]:
+                                                  - combobox [disabled]:
+                                                    - option "Please Select..." [selected]
+                                                    - option "Extremely High"
+                                                    - option "Very High"
+                                                    - option "High"
+                                                    - option "Medium"
+                                                    - option "Low"
+                                                    - option "Very Low"
+                                                    - option "Extremely Low"
+                                              - cell "Please Select..." [ref=f2e407] [cursor=pointer]:
+                                                - generic [ref=f2e408]:
+                                                  - combobox [disabled]:
+                                                    - option "Please Select..." [selected]
+                                                    - option "Very High"
+                                                    - option "High"
+                                                    - option "Medium"
+                                                    - option "Low"
+                                                    - option "Very Low"
+                                              - cell [ref=f2e409] [cursor=pointer]:
+                                                - generic [ref=f2e411]:
+                                                  - textbox [disabled]
+                                              - cell "Please Select..." [ref=f2e412] [cursor=pointer]:
+                                                - generic [ref=f2e413]:
+                                                  - combobox [disabled]:
+                                                    - option "Please Select..." [selected]
+                                                    - option "Yes"
+                                                    - option "No"
+                                              - cell [ref=f2e414] [cursor=pointer]:
+                                                - generic [ref=f2e416]:
+                                                  - textbox [disabled]
+                                              - cell "Delete" [ref=f2e417] [cursor=pointer]:
+                                                - generic [ref=f2e420]:
+                                                  - link "Delete":
+                                                    - /url: "#"
+                                            - row "Production Please Select... Please Select... Please Select... Please Select... Delete" [ref=f2e421]:
+                                              - cell "Production" [ref=f2e422] [cursor=pointer]:
+                                                - generic [ref=f2e424]:
+                                                  - combobox "Please Select..." [disabled]: Production
+                                              - cell "Please Select..." [ref=f2e426] [cursor=pointer]:
+                                                - generic [ref=f2e427]:
+                                                  - combobox [disabled]:
+                                                    - option "Please Select..." [selected]
+                                                    - option "Very High"
+                                                    - option "High"
+                                                    - option "Medium"
+                                                    - option "Low"
+                                                    - option "Very Low"
+                                              - cell "Please Select..." [ref=f2e428] [cursor=pointer]:
+                                                - generic [ref=f2e429]:
+                                                  - combobox [disabled]:
+                                                    - option "Please Select..." [selected]
+                                                    - option "Extremely High"
+                                                    - option "Very High"
+                                                    - option "High"
+                                                    - option "Medium"
+                                                    - option "Low"
+                                                    - option "Very Low"
+                                                    - option "Extremely Low"
+                                              - cell "Please Select..." [ref=f2e430] [cursor=pointer]:
+                                                - generic [ref=f2e431]:
+                                                  - combobox [disabled]:
+                                                    - option "Please Select..." [selected]
+                                                    - option "Very High"
+                                                    - option "High"
+                                                    - option "Medium"
+                                                    - option "Low"
+                                                    - option "Very Low"
+                                              - cell [ref=f2e432] [cursor=pointer]:
+                                                - generic [ref=f2e434]:
+                                                  - textbox [disabled]
+                                              - cell "Please Select..." [ref=f2e435] [cursor=pointer]:
+                                                - generic [ref=f2e436]:
+                                                  - combobox [disabled]:
+                                                    - option "Please Select..." [selected]
+                                                    - option "Yes"
+                                                    - option "No"
+                                              - cell [ref=f2e437] [cursor=pointer]:
+                                                - generic [ref=f2e439]:
+                                                  - textbox [disabled]
+                                              - cell "Delete" [ref=f2e440] [cursor=pointer]:
+                                                - generic [ref=f2e443]:
+                                                  - link "Delete":
+                                                    - /url: "#"
+                                        - link "Add item" [ref=f2e447] [cursor=pointer]:
+                                          - /url: "#"
+                                          - generic [ref=f2e448]: 
+                                          - text: Add item
+                                  - generic [ref=f2e451]:
+                                    - generic [ref=f2e453]:
+                                      - generic [ref=f2e457]:
+                                        - text: Attachments
+                                        - img [ref=f2e458]
+                                      - link "+ Add" [ref=f2e461] [cursor=pointer]:
+                                        - /url: "#"
+                                      - link "Bulk Download" [ref=f2e464] [cursor=pointer]:
+                                        - /url: "#"
+                                        - generic [ref=f2e465]: "8"
+                                        - text: Bulk Download
+                                    - generic [ref=f2e474]:
+                                      - heading "Disclose Others" [level=2] [ref=f2e476] [cursor=pointer]:
+                                        - generic "Disclose Others" [ref=f2e477]
+                                        - heading "Others" [level=2] [ref=f2e480]
+                                      - text: 
+                                - generic [ref=f2e493]:
+                                  - button "Discard Workflow" [ref=f2e498] [cursor=pointer]
+                                  - button "Cancel" [ref=f2e503] [cursor=pointer]
+                                  - button "Next" [ref=f2e508] [cursor=pointer]
+                - status [ref=f2e524]
+                - status [ref=f2e525]
+                - status [ref=f2e527]
+                - status [ref=f2e528]
+                - status [ref=f2e529]
+                - status [ref=f2e530]
+                - status [ref=f2e531]
+                - status [ref=f2e532]
+        - navigation "Open ChatBot" [ref=e224] [cursor=pointer]:
+          - img "Girl in a jacket" [ref=e225]
+    - contentinfo "Bottom Panel" [ref=e226]:
+      - generic [ref=e229]:
+        - generic [ref=e231]: © Siemens AG 2015-2026
+        - link "Corporate Information" [ref=e234] [cursor=pointer]:
+          - /url: "#"
+        - link "Privacy Policy" [ref=e237] [cursor=pointer]:
+          - /url: "#"
+        - link "Terms of Use" [ref=e240] [cursor=pointer]:
+          - /url: "#"
+```

@@ -1,0 +1,7 @@
+[WorkflowPage] Validated workflow input data for item 15, index 20
+[WorkflowPage] Starting Work Details form fill
+[WorkflowPage] Enter Assignee field not found for correctiveActionDefined="Yes" — field may be hidden for this selection, skipping.
+[WorkflowPage] Date set successfully from value "38412"
+[WorkflowPage] Completed Work Details form and moved to next step
+[WorkflowPage] Validated participant/notification data for user contains "ACES test user 04"
+[WorkflowPage] Starting Contact Persons and Notifications steps
